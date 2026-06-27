@@ -1,0 +1,8 @@
+# CrewAI core. Pinned to a recent stable line for a reproducible workshop.
+crewai>=0.86.0,<1.0.0
+
+# Optional tools (web search, file read, etc.). Used only for the bonus step.
+crewai-tools>=0.17.0
+
+# Loads your free-LLM settings from the .env file.
+python-dotenv>=1.0.0
